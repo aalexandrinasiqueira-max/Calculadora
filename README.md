@@ -1,1 +1,1 @@
-# Calculadora
+# Calculadora É uma pequena simulação de um Teste de Software (sendo utilizado o Teste Unitário) em uma calculadora, onde você insere dois números e escolhe o tipo de conta que quer fazer (como soma, subtração, divisão, etc.) e depois é só calcular que o resultado aparece.
